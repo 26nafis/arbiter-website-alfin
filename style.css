@@ -36,7 +36,7 @@ p{margin-bottom:1.1rem}
 /* 2 Keseharian */
 .s2 h2{font-size:clamp(1.75rem,6vw,2.5rem);max-width:20ch;margin-bottom:1.5rem}
 .photo{margin:0}
-.photo img{width:100%;height:auto;display:block;filter:contrast(1.03) saturate(.9)}
+.photo img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center;display:block;filter:contrast(1.03) saturate(.9)}@media (min-width:992px){.photo img{aspect-ratio:4/5}}
 .photo figcaption{font-size:.75rem;letter-spacing:.08em;margin-top:.6rem;border-top:1px solid var(--charcoal);padding-top:.4rem}
 
 /* 3 Riuh */
