@@ -27,7 +27,13 @@
 <!-- 1. PEMBUKA -->
 <header class="s hero">
   <div class="container d-flex flex-column flex-grow-1">
-    <picture class="brand-logo"><source media="(prefers-color-scheme: dark)" srcset="img/logo-arbiter-kopi-dark-transparent.png"><img class="logo" src="img/logo-arbiter-kopi-transparent.png" alt="Logo ARBITER KOPI" width="202" height="116" decoding="async"></picture>
+    <div class="theme-switcher">
+      <button class="theme-toggle" type="button" aria-label="Ganti mode warna" aria-pressed="false">
+        <span class="theme-toggle-track"><span class="theme-toggle-knob"><span class="theme-icon">☼</span></span></span>
+        <span class="theme-label">LIGHT MODE</span>
+      </button>
+    </div>
+    <picture class="brand-logo"><img class="logo logo-light" src="img/logo-arbiter-kopi-transparent.png" alt="Logo ARBITER KOPI" width="202" height="116" decoding="async"><img class="logo logo-dark" src="img/logo-arbiter-kopi-dark-transparent.png" alt="" width="202" height="116" aria-hidden="true" decoding="async"></picture>
     <div class="hero-main">
       <p class="rubrik terra">ARBITER ON CAMPUS</p>
       <h1 class="display">Di tengah aktivitas kampus, <span>ARBITER</span> hadir menemani.</h1>
@@ -154,5 +160,25 @@
   </div>
 </footer>
 
+<script>
+(function () {
+  const root = document.documentElement;
+  const toggle = document.querySelector('.theme-toggle');
+  const label = document.querySelector('.theme-label');
+  function applyTheme(theme) {
+    root.dataset.theme = theme;
+    localStorage.setItem('arbiter-theme', theme);
+    const dark = theme === 'dark';
+    toggle.setAttribute('aria-pressed', dark);
+    toggle.setAttribute('aria-label', dark ? 'Aktifkan mode terang' : 'Aktifkan mode gelap');
+    label.textContent = dark ? 'DARK MODE' : 'LIGHT MODE';
+  }
+  const saved = localStorage.getItem('arbiter-theme');
+  applyTheme(saved === 'dark' ? 'dark' : 'light');
+  toggle.addEventListener('click', function () {
+    applyTheme(root.dataset.theme === 'dark' ? 'light' : 'dark');
+  });
+})();
+</script>
 </body>
 </html>
