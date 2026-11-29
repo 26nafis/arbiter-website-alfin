@@ -60,7 +60,7 @@ p{margin-bottom:1.1rem}
 /* 6 Digagas */
 .s5{background:var(--beige);border-top:1px solid var(--charcoal);border-bottom:1px solid var(--charcoal)}
 .s5 h2{font-size:clamp(1.75rem,7vw,3.25rem);margin-bottom:1.5rem}
-.stamp{display:inline-block;border:1.5px solid var(--terracotta);color:var(--terracotta);font-size:.75rem;font-weight:700;letter-spacing:.16em;padding:.3rem .7rem;text-transform:uppercase;margin-bottom:1.5rem}
+.stamp{display:inline-block;border:1.5px solid var(--terracotta);color:var(--terracotta);font-size:.75rem;font-weight:700;letter-spacing:.16em;padding:.3rem .7rem;text-transform:uppercase;margin:0 .5rem .75rem 0}.coming-soon{display:inline-block;color:var(--terracotta);font-size:.75rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;margin-bottom:1.5rem}
 
 .literacy-photo{margin:2rem 0 0}.literacy-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block;border:1px solid var(--charcoal);filter:contrast(1.03) saturate(.92)}.literacy-photo figcaption{font-size:.75rem;letter-spacing:.08em;margin-top:.6rem;border-top:1px solid var(--charcoal);padding-top:.4rem}
 
