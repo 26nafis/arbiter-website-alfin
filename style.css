@@ -1,0 +1,77 @@
+/* ARBITER ON CAMPUS — Digital Editorial Zine */
+:root{
+  --cream:#F4EFE6; --charcoal:#1E1D1B; --terracotta:#C2562F; --beige:#D9CDBA;
+  --font-head:'Anton','Archivo Narrow',Impact,sans-serif;
+  --font-body:'Inter',system-ui,sans-serif;
+}
+html{scroll-behavior:smooth}
+body{background:var(--cream);color:var(--charcoal);font-family:var(--font-body);font-size:1.0625rem;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+:focus-visible{outline:3px solid var(--terracotta);outline-offset:3px}
+a{color:inherit}
+
+.display{font-family:var(--font-head);font-weight:400;text-transform:uppercase;line-height:1.02;letter-spacing:.005em;margin:0}
+.rubrik{font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;display:flex;align-items:center;gap:.9rem;margin-bottom:1.75rem}
+.rubrik::after{content:"";flex:1;height:1px;background:var(--charcoal)}
+.rubrik.terra{color:var(--terracotta)}
+.rubrik.terra::after{background:var(--terracotta)}
+.lead-text{max-width:34rem}
+p{margin-bottom:1.1rem}
+
+.s{padding:4.5rem 0;border-top:1px solid var(--charcoal)}
+.s-loose{padding:7rem 0}
+
+/* 1 Hero */
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:1.75rem 0 1.5rem;border-top:0}
+.logo{width:150px;height:auto;display:block}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:center;padding:3rem 0}
+.hero h1{font-size:clamp(2.75rem,12.5vw,7.5rem);max-width:12ch}
+.hero h1 span{color:var(--terracotta)}
+.hero .intro{margin-top:2rem;max-width:26rem}
+.scroll-hint{font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.8rem}
+.scroll-hint::before{content:"";width:1px;height:2.5rem;background:var(--charcoal);animation:drop 2s ease-in-out infinite;transform-origin:top}
+@keyframes drop{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+
+/* 2 Keseharian */
+.s2 h2{font-size:clamp(1.75rem,6vw,2.5rem);max-width:20ch;margin-bottom:1.5rem}
+.photo{margin:0}
+.photo img{width:100%;height:auto;display:block;filter:contrast(1.03) saturate(.9)}
+.photo figcaption{font-size:.75rem;letter-spacing:.08em;margin-top:.6rem;border-top:1px solid var(--charcoal);padding-top:.4rem}
+
+/* 3 Riuh */
+.s3{text-align:left}
+.pull{font-size:clamp(2.5rem,13vw,8.5rem);color:var(--terracotta);margin:3rem 0;max-width:9ch}
+.s3 .closing{border-left:3px solid var(--charcoal);padding-left:1.25rem}
+
+/* 4 Kenapa */
+.entry{font-family:var(--font-head);font-size:clamp(1.75rem,6vw,2rem);text-transform:lowercase;line-height:1.1;margin-bottom:1.5rem}
+.entry small{font-family:var(--font-body);font-size:.9rem;font-style:italic;color:var(--terracotta);text-transform:none;margin-right:.5rem}
+.reading-photo{margin:0}.reading-photo img{width:100%;aspect-ratio:1/1;height:auto;object-fit:cover;object-position:center;display:block;border:1px solid var(--charcoal);filter:contrast(1.03) saturate(.92)}.reading-photo figcaption{font-size:.75rem;letter-spacing:.08em;margin-top:.6rem;border-top:1px solid var(--charcoal);padding-top:.4rem}@media (min-width:992px){.reading-photo img{aspect-ratio:4/5}}
+
+/* 5 Digagas */
+.s5{background:var(--beige);border-top:1px solid var(--charcoal);border-bottom:1px solid var(--charcoal)}
+.s5 h2{font-size:clamp(1.75rem,7vw,3.25rem);margin-bottom:1.5rem}
+.stamp{display:inline-block;border:1.5px solid var(--terracotta);color:var(--terracotta);font-size:.75rem;font-weight:700;letter-spacing:.16em;padding:.3rem .7rem;text-transform:uppercase;margin-bottom:1.5rem}
+
+/* 6 Temui */
+.s6 h2.title{font-size:clamp(2.5rem,11vw,6rem);margin-bottom:1.5rem}
+.cta-box{margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--charcoal)}
+.cta-box h3{font-size:clamp(1.75rem,6vw,2.25rem);color:var(--terracotta);margin-bottom:1rem}
+.btn-arbiter{display:inline-block;background:var(--charcoal);color:var(--cream);font-weight:600;letter-spacing:.06em;text-transform:uppercase;font-size:.9rem;padding:1rem 1.75rem;border:2px solid var(--charcoal);border-radius:0;text-decoration:none;transition:background .15s,color .15s}
+.btn-arbiter:hover{background:var(--terracotta);border-color:var(--terracotta);color:var(--cream)}
+
+/* Footer */
+.foot{background:var(--charcoal);color:var(--cream);padding:3.5rem 0 2.5rem}
+.foot .tag{font-size:clamp(1.75rem,7vw,3rem);margin-bottom:2rem}
+.foot a{text-decoration:none;border-bottom:1px solid var(--terracotta)}
+.foot a:hover{color:var(--terracotta)}
+.foot .meta{font-size:.9rem;display:flex;flex-wrap:wrap;gap:.5rem 2rem}
+
+@media (min-width:992px){
+  body{font-size:1.125rem}
+  .s{padding:6rem 0}.s-loose{padding:10rem 0}
+  .logo{width:200px}
+  .s2 h2{margin-bottom:2rem}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-hint::before{animation:none}}
