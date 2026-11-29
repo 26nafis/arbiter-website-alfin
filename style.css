@@ -84,4 +84,12 @@ p{margin-bottom:1.1rem}
   .logo{width:200px}
   .s2 h2{margin-bottom:1.5rem}
 }
+/* Mode gelap mengikuti preferensi perangkat */
+@media (prefers-color-scheme:dark){
+  :root{--cream:#1b1a18;--charcoal:#f4efe6;--terracotta:#e4774d;--beige:#302c27}
+  body{background:var(--cream);color:var(--charcoal)}
+  .logo{filter:invert(1) hue-rotate(180deg);border-radius:2px}
+  .philosophy{background:#11100f;color:var(--charcoal)}
+  .foot{background:#0d0c0b;color:var(--charcoal)}
+}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.scroll-hint::before{animation:none}}
