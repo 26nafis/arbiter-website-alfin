@@ -23,12 +23,12 @@ p{margin-bottom:1.1rem}
 .s-loose{padding:5rem 0}
 
 /* 1 Hero */
-.hero{min-height:100svh;display:flex;flex-direction:column;padding:1.75rem 0 1.5rem;border-top:0}
+.hero{min-height:82svh;display:flex;flex-direction:column;padding:1.25rem 0 1rem;border-top:0}
 .logo{width:150px;height:auto;display:block}
-.hero-main{flex:1;display:flex;flex-direction:column;justify-content:flex-start;padding:1.5rem 0 3rem}.hero .logo{margin-bottom:1.25rem}
+.hero-main{flex:1;display:flex;flex-direction:column;justify-content:flex-start;padding:.75rem 0 1.5rem}.hero .logo{margin-bottom:.75rem}
 .hero h1{font-size:clamp(2.75rem,12.5vw,7.5rem);max-width:12ch}
 .hero h1 span{color:var(--terracotta)}
-.hero .intro{margin-top:2rem;max-width:26rem}
+.hero .intro{margin-top:1rem;max-width:26rem}
 .scroll-hint{font-size:.75rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;display:inline-flex;align-items:center;gap:.8rem}
 .scroll-hint::before{content:"";width:1px;height:2.5rem;background:var(--charcoal);animation:drop 2s ease-in-out infinite;transform-origin:top}
 @keyframes drop{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
