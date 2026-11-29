@@ -19,8 +19,8 @@ Buka `http://localhost:8080`.
 - `index.html` — struktur dan konten halaman
 - `style.css` — desain responsif, warna, tipografi, dan aksesibilitas dasar
 - `img/logo-arbiter-kopi.png` — logo ARBITER KOPI yang digunakan
-- `img/kampus-1.jpg` — foto section keseharian
-- `img/pojok-baca.png` — foto pojok baca section Kenapa ARBITER
+- `img/kampus-1.png` — foto section keseharian
+- `img/pojok-baca.jpg` — foto pojok baca section Kenapa ARBITER
 - `img/pojok-literasi.png` — foto section ARBITER Space × Pojok Literasi
 - `img/favicon.png` — favicon
 
