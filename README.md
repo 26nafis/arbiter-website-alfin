@@ -21,6 +21,7 @@ Buka `http://localhost:8080`.
 - `img/image.png` — logo ARBITER KOPI yang diberikan
 - `img/kampus-1.jpg` — foto section keseharian
 - `img/pojok-baca.png` — foto pojok baca section Kenapa ARBITER
+- `img/pojok-literasi.png` — foto section ARBITER Space × Pojok Literasi
 - `img/favicon.png` — favicon
 
 ## Update konten

@@ -62,7 +62,9 @@ p{margin-bottom:1.1rem}
 .s5 h2{font-size:clamp(1.75rem,7vw,3.25rem);margin-bottom:1.5rem}
 .stamp{display:inline-block;border:1.5px solid var(--terracotta);color:var(--terracotta);font-size:.75rem;font-weight:700;letter-spacing:.16em;padding:.3rem .7rem;text-transform:uppercase;margin-bottom:1.5rem}
 
-/* 6 Temui */
+.literacy-photo{margin:2rem 0 0}.literacy-photo img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:center;display:block;border:1px solid var(--charcoal);filter:contrast(1.03) saturate(.92)}.literacy-photo figcaption{font-size:.75rem;letter-spacing:.08em;margin-top:.6rem;border-top:1px solid var(--charcoal);padding-top:.4rem}
+
+/* 7 Temui */
 .s6 h2.title{font-size:clamp(2.5rem,11vw,6rem);margin-bottom:1.5rem}
 .cta-box{margin-top:3.5rem;padding-top:2rem;border-top:1px solid var(--charcoal)}
 .cta-box h3{font-size:clamp(1.75rem,6vw,2.25rem);color:var(--terracotta);margin-bottom:1rem}
